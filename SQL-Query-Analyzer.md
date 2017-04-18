@@ -12,19 +12,19 @@ To this end, I'd like to create a SQL query analyzer which will give verbose log
 
 # Requirements
 * In a JOIN, should tell you
-** Whether the keys have duplicates on either side (i.e. what type of join? 1:1, 1:m, m:1, m:m?)
-** What share of keys is null on either side (since they won't be joined)
-** What share of keys is actually joined
-** If possible, be able to quickly point to example records of each of the above 3 cases
+    * Whether the keys have duplicates on either side (i.e. what type of join? 1:1, 1:m, m:1, m:m?)
+    * What share of keys is null on either side (since they won't be joined)
+    * What share of keys is actually joined
+    * If possible, be able to quickly point to example records of each of the above 3 cases
 * In a WHERE clause, should tell you exactly how many records are being dropped as a result of this clause. A user should be able to specify an "order" in which WHERE clauses are "executed", to see how many more records are being dropped at each step. A sensible default would be to assume the order in which the clauses were written.
-** The tool should be able to handle nesting.
+    * The tool should be able to handle nesting.
 
 # Functional specification
 
 # User experience design
 * The user should be able to decide which operations should be verbose and not
 * It would be ideal if the verbose log for a particular operation was shown as a permanently visible tooltip pointing to the specific clause of the original query where the operation is done. This way the query would be populated with an outwards-growing tree of tooltips.
-# When possible, the query analyzer must be able to describe the "order" in which operations were carried out and the logging at each step.
+* When possible, the query analyzer must be able to describe the "order" in which operations were carried out and the logging at each step.
 
 # Implementation plan
 
