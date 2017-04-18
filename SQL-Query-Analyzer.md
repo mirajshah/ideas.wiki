@@ -13,8 +13,8 @@ To this end, I'd like to create a SQL query analyzer which will give verbose log
 # Requirements
 * In a JOIN, should tell you
     * Whether the keys have duplicates on either side (i.e. what type of join? 1:1, 1:m, m:1, m:m?)
-    * What share of keys is null on either side (since they won't be joined)
-    * What share of keys is actually joined
+    * What share of keys is null on both sides (since they won't be joined)
+    * What share of keys is actually joined on both sides
     * If possible, be able to quickly point to example records of each of the above 3 cases
 * In a WHERE clause, should tell you exactly how many records are being dropped as a result of this clause. A user should be able to specify an "order" in which WHERE clauses are "executed", to see how many more records are being dropped at each step. A sensible default would be to assume the order in which the clauses were written.
     * The tool should be able to handle nesting.
