@@ -17,6 +17,6 @@ I'd like to implement a Stata package which uses the OCI to pull data from Oracl
 
 # Implementation plan
 * Investigate the Stata C API, [stplugin.h](http://www.stata.com/plugins/stplugin.c).
-** Use [stata-pydata](https://github.com/thomas9t/stata-pydata) as a reference
+    * Use [stata-pydata](https://github.com/thomas9t/stata-pydata) as a reference
 
 # Implementation
