@@ -1,0 +1,1 @@
+A space for turning ideas into concrete software projects. I will try to follow the format of a corporate wiki, for example the [Mozilla wiki](https://wiki.mozilla.org/Privacy/Features/Site-based_data_management_UI).
