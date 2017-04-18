@@ -11,7 +11,7 @@ To this end, I'd like to create a SQL query analyzer which will give verbose log
 * Python
 
 # Requirements
-* In a JOIN, should tell you:
+* In a JOIN, should tell you
 ** Whether the keys have duplicates on either side (i.e. what type of join? 1:1, 1:m, m:1, m:m?)
 ** What share of keys is null on either side (since they won't be joined)
 ** What share of keys is actually joined
